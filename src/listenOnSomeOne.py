@@ -166,15 +166,15 @@ async def launch_wireshark(interface, target_ip, exclude_ips, url_file="assets/u
 
 
 def print_usage():
-    print(Fore.RED + f"{'<|>'*30}\n")
+    print(Fore.RED + f"{'<|>'*40}\n")
     print(Fore.CYAN + "Usage:")
-    print(Fore.YELLOW + "\tsudo python3 src/listenOnSomeOne.py <target_ip> <interface>")
-    print(Fore.YELLOW + "\tsudo python3 src/listenOnSomeOne.py --scan\n")
+    print(Fore.YELLOW + "\tstealth-chopper <target_ip> <interface>")
+    print(Fore.YELLOW + "\tstealth-chopper --scan\n")
     print(Fore.CYAN + "Examples:")
-    print(Fore.YELLOW + "\tsudo python3 src/listenOnSomeOne.py 192.168.1.147 wlan0")
-    print(Fore.YELLOW + "\tsudo python3 src/listenOnSomeOne.py --scan")
+    print(Fore.YELLOW + "\tstealth-chopper 192.168.1.147 wlan0")
+    print(Fore.YELLOW + "\tstealth-chopper --scan")
     print(Fore.CYAN + "\t(Automatically scans the network and lets you choose a target)\n")
-    print(Fore.RED + f"{'<|>'*30}\n")
+    print(Fore.RED + f"{'<|>'*40}\n")
 
 def interactive_menu():
     print(Fore.CYAN + "\nHow would you like to run the script?\n")
@@ -282,4 +282,3 @@ if __name__ == "__main__":
 
     except RuntimeError as e:
         print(f"[!] Error: {e}")
-
