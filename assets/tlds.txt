@@ -1,0 +1,2662 @@
+[
+    {
+        "country": "Afghanistan",
+        "tlds": [
+            ".af"
+        ]
+    },
+    {
+        "country": "Albania",
+        "tlds": [
+            ".al"
+        ]
+    },
+    {
+        "country": "Algeria",
+        "tlds": [
+            ".dz"
+        ]
+    },
+    {
+        "country": "American Samoa",
+        "tlds": [
+            ".as"
+        ]
+    },
+    {
+        "country": "Andorra",
+        "tlds": [
+            ".ad"
+        ]
+    },
+    {
+        "country": "Angola",
+        "tlds": [
+            ".ao"
+        ]
+    },
+    {
+        "country": "Anguilla",
+        "tlds": [
+            ".ai"
+        ]
+    },
+    {
+        "country": "Antarctica",
+        "tlds": [
+            ".aq"
+        ]
+    },
+    {
+        "country": "Antigua and Barbuda",
+        "tlds": [
+            ".ag"
+        ]
+    },
+    {
+        "country": "Argentina",
+        "tlds": [
+            ".ar"
+        ]
+    },
+    {
+        "country": "Armenia",
+        "tlds": [
+            ".am"
+        ]
+    },
+    {
+        "country": "Aruba",
+        "tlds": [
+            ".aw"
+        ]
+    },
+    {
+        "country": "Australia",
+        "tlds": [
+            ".au"
+        ]
+    },
+    {
+        "country": "Austria",
+        "tlds": [
+            ".at"
+        ]
+    },
+    {
+        "country": "Azerbaijan",
+        "tlds": [
+            ".az"
+        ]
+    },
+    {
+        "country": "Bahamas",
+        "tlds": [
+            ".bs"
+        ]
+    },
+    {
+        "country": "Bahrain",
+        "tlds": [
+            ".bh"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "tlds": [
+            ".bd"
+        ]
+    },
+    {
+        "country": "Barbados",
+        "tlds": [
+            ".bb"
+        ]
+    },
+    {
+        "country": "Belarus",
+        "tlds": [
+            ".by"
+        ]
+    },
+    {
+        "country": "Belgium",
+        "tlds": [
+            ".be"
+        ]
+    },
+    {
+        "country": "Belize",
+        "tlds": [
+            ".bz"
+        ]
+    },
+    {
+        "country": "Benin",
+        "tlds": [
+            ".bj"
+        ]
+    },
+    {
+        "country": "Bermuda",
+        "tlds": [
+            ".bm"
+        ]
+    },
+    {
+        "country": "Bhutan",
+        "tlds": [
+            ".bt"
+        ]
+    },
+    {
+        "country": "Bolivia, Plurinational State of",
+        "tlds": [
+            ".bo"
+        ]
+    },
+    {
+        "country": "Bosnia and Herzegovina",
+        "tlds": [
+            ".ba"
+        ]
+    },
+    {
+        "country": "Botswana",
+        "tlds": [
+            ".bw"
+        ]
+    },
+    {
+        "country": "Bouvet Island",
+        "tlds": [
+            ".bv"
+        ]
+    },
+    {
+        "country": "Brazil",
+        "tlds": [
+            ".br"
+        ]
+    },
+    {
+        "country": "British Indian Ocean Territory",
+        "tlds": [
+            ".io"
+        ]
+    },
+    {
+        "country": "Brunei Darussalam",
+        "tlds": [
+            ".bn"
+        ]
+    },
+    {
+        "country": "Bulgaria",
+        "tlds": [
+            ".bg"
+        ]
+    },
+    {
+        "country": "Burkina Faso",
+        "tlds": [
+            ".bf"
+        ]
+    },
+    {
+        "country": "Burundi",
+        "tlds": [
+            ".bi"
+        ]
+    },
+    {
+        "country": "Cabo Verde",
+        "tlds": [
+            ".cv"
+        ]
+    },
+    {
+        "country": "Cambodia",
+        "tlds": [
+            ".kh"
+        ]
+    },
+    {
+        "country": "Cameroon",
+        "tlds": [
+            ".cm"
+        ]
+    },
+    {
+        "country": "Canada",
+        "tlds": [
+            ".ca"
+        ]
+    },
+    {
+        "country": "Cayman Islands",
+        "tlds": [
+            ".ky"
+        ]
+    },
+    {
+        "country": "Central African Republic",
+        "tlds": [
+            ".cf"
+        ]
+    },
+    {
+        "country": "Chad",
+        "tlds": [
+            ".td"
+        ]
+    },
+    {
+        "country": "Chile",
+        "tlds": [
+            ".cl"
+        ]
+    },
+    {
+        "country": "China",
+        "tlds": [
+            ".cn"
+        ]
+    },
+    {
+        "country": "Christmas Island",
+        "tlds": [
+            ".cx"
+        ]
+    },
+    {
+        "country": "Cocos (Keeling) Islands",
+        "tlds": [
+            ".cc"
+        ]
+    },
+    {
+        "country": "Colombia",
+        "tlds": [
+            ".co"
+        ]
+    },
+    {
+        "country": "Comoros",
+        "tlds": [
+            ".km"
+        ]
+    },
+    {
+        "country": "Congo",
+        "tlds": [
+            ".cg"
+        ]
+    },
+    {
+        "country": "Congo, The Democratic Republic of the",
+        "tlds": [
+            ".cd"
+        ]
+    },
+    {
+        "country": "Cook Islands",
+        "tlds": [
+            ".ck"
+        ]
+    },
+    {
+        "country": "Costa Rica",
+        "tlds": [
+            ".cr"
+        ]
+    },
+    {
+        "country": "Croatia",
+        "tlds": [
+            ".hr"
+        ]
+    },
+    {
+        "country": "Cuba",
+        "tlds": [
+            ".cu"
+        ]
+    },
+    {
+        "country": "Curaçao",
+        "tlds": [
+            ".cw"
+        ]
+    },
+    {
+        "country": "Cyprus",
+        "tlds": [
+            ".cy"
+        ]
+    },
+    {
+        "country": "Czechia",
+        "tlds": [
+            ".cz"
+        ]
+    },
+    {
+        "country": "Côte d'Ivoire",
+        "tlds": [
+            ".ci"
+        ]
+    },
+    {
+        "country": "Denmark",
+        "tlds": [
+            ".dk"
+        ]
+    },
+    {
+        "country": "Djibouti",
+        "tlds": [
+            ".dj"
+        ]
+    },
+    {
+        "country": "Dominica",
+        "tlds": [
+            ".dm"
+        ]
+    },
+    {
+        "country": "Dominican Republic",
+        "tlds": [
+            ".do"
+        ]
+    },
+    {
+        "country": "Ecuador",
+        "tlds": [
+            ".ec"
+        ]
+    },
+    {
+        "country": "Egypt",
+        "tlds": [
+            ".eg"
+        ]
+    },
+    {
+        "country": "El Salvador",
+        "tlds": [
+            ".sv"
+        ]
+    },
+    {
+        "country": "Equatorial Guinea",
+        "tlds": [
+            ".gq"
+        ]
+    },
+    {
+        "country": "Eritrea",
+        "tlds": [
+            ".er"
+        ]
+    },
+    {
+        "country": "Estonia",
+        "tlds": [
+            ".ee"
+        ]
+    },
+    {
+        "country": "Eswatini",
+        "tlds": [
+            ".sz"
+        ]
+    },
+    {
+        "country": "Ethiopia",
+        "tlds": [
+            ".et"
+        ]
+    },
+    {
+        "country": "Falkland Islands (Malvinas)",
+        "tlds": [
+            ".fk"
+        ]
+    },
+    {
+        "country": "Faroe Islands",
+        "tlds": [
+            ".fo"
+        ]
+    },
+    {
+        "country": "Fiji",
+        "tlds": [
+            ".fj"
+        ]
+    },
+    {
+        "country": "Finland",
+        "tlds": [
+            ".fi"
+        ]
+    },
+    {
+        "country": "France",
+        "tlds": [
+            ".fr"
+        ]
+    },
+    {
+        "country": "French Guiana",
+        "tlds": [
+            ".gf"
+        ]
+    },
+    {
+        "country": "French Polynesia",
+        "tlds": [
+            ".pf"
+        ]
+    },
+    {
+        "country": "French Southern Territories",
+        "tlds": [
+            ".tf"
+        ]
+    },
+    {
+        "country": "Gabon",
+        "tlds": [
+            ".ga"
+        ]
+    },
+    {
+        "country": "Gambia",
+        "tlds": [
+            ".gm"
+        ]
+    },
+    {
+        "country": "Georgia",
+        "tlds": [
+            ".ge"
+        ]
+    },
+    {
+        "country": "Germany",
+        "tlds": [
+            ".de"
+        ]
+    },
+    {
+        "country": "Ghana",
+        "tlds": [
+            ".gh"
+        ]
+    },
+    {
+        "country": "Gibraltar",
+        "tlds": [
+            ".gi"
+        ]
+    },
+    {
+        "country": "Greece",
+        "tlds": [
+            ".gr"
+        ]
+    },
+    {
+        "country": "Greenland",
+        "tlds": [
+            ".gl"
+        ]
+    },
+    {
+        "country": "Grenada",
+        "tlds": [
+            ".gd"
+        ]
+    },
+    {
+        "country": "Guadeloupe",
+        "tlds": [
+            ".gp"
+        ]
+    },
+    {
+        "country": "Guam",
+        "tlds": [
+            ".gu"
+        ]
+    },
+    {
+        "country": "Guatemala",
+        "tlds": [
+            ".gt"
+        ]
+    },
+    {
+        "country": "Guernsey",
+        "tlds": [
+            ".gg"
+        ]
+    },
+    {
+        "country": "Guinea",
+        "tlds": [
+            ".gn"
+        ]
+    },
+    {
+        "country": "Guinea-Bissau",
+        "tlds": [
+            ".gw"
+        ]
+    },
+    {
+        "country": "Guyana",
+        "tlds": [
+            ".gy"
+        ]
+    },
+    {
+        "country": "Haiti",
+        "tlds": [
+            ".ht"
+        ]
+    },
+    {
+        "country": "Heard Island and McDonald Islands",
+        "tlds": [
+            ".hm"
+        ]
+    },
+    {
+        "country": "Holy See (Vatican City State)",
+        "tlds": [
+            ".va"
+        ]
+    },
+    {
+        "country": "Honduras",
+        "tlds": [
+            ".hn"
+        ]
+    },
+    {
+        "country": "Hong Kong",
+        "tlds": [
+            ".hk"
+        ]
+    },
+    {
+        "country": "Hungary",
+        "tlds": [
+            ".hu"
+        ]
+    },
+    {
+        "country": "Iceland",
+        "tlds": [
+            ".is"
+        ]
+    },
+    {
+        "country": "India",
+        "tlds": [
+            ".in"
+        ]
+    },
+    {
+        "country": "Indonesia",
+        "tlds": [
+            ".id"
+        ]
+    },
+    {
+        "country": "International",
+        "tlds": [
+            ".aaa",
+            ".aarp",
+            ".abb",
+            ".abbott",
+            ".abbvie",
+            ".abc",
+            ".able",
+            ".abogado",
+            ".abudhabi",
+            ".ac",
+            ".academy",
+            ".accenture",
+            ".accountant",
+            ".accountants",
+            ".aco",
+            ".actor",
+            ".ads",
+            ".adult",
+            ".aeg",
+            ".aero",
+            ".aetna",
+            ".afl",
+            ".africa",
+            ".agakhan",
+            ".agency",
+            ".aig",
+            ".airbus",
+            ".airforce",
+            ".airtel",
+            ".akdn",
+            ".alibaba",
+            ".alipay",
+            ".allfinanz",
+            ".allstate",
+            ".ally",
+            ".alsace",
+            ".alstom",
+            ".amazon",
+            ".americanexpress",
+            ".americanfamily",
+            ".amex",
+            ".amfam",
+            ".amica",
+            ".amsterdam",
+            ".analytics",
+            ".android",
+            ".anquan",
+            ".anz",
+            ".aol",
+            ".apartments",
+            ".app",
+            ".apple",
+            ".aquarelle",
+            ".arab",
+            ".aramco",
+            ".archi",
+            ".army",
+            ".arpa",
+            ".art",
+            ".arte",
+            ".asda",
+            ".asia",
+            ".associates",
+            ".athleta",
+            ".attorney",
+            ".auction",
+            ".audi",
+            ".audible",
+            ".audio",
+            ".auspost",
+            ".author",
+            ".auto",
+            ".autos",
+            ".aws",
+            ".axa",
+            ".azure",
+            ".baby",
+            ".baidu",
+            ".banamex",
+            ".band",
+            ".bank",
+            ".bar",
+            ".barcelona",
+            ".barclaycard",
+            ".barclays",
+            ".barefoot",
+            ".bargains",
+            ".baseball",
+            ".basketball",
+            ".bauhaus",
+            ".bayern",
+            ".bbc",
+            ".bbt",
+            ".bbva",
+            ".bcg",
+            ".bcn",
+            ".beats",
+            ".beauty",
+            ".beer",
+            ".berlin",
+            ".best",
+            ".bestbuy",
+            ".bet",
+            ".bharti",
+            ".bible",
+            ".bid",
+            ".bike",
+            ".bing",
+            ".bingo",
+            ".bio",
+            ".biz",
+            ".black",
+            ".blackfriday",
+            ".blockbuster",
+            ".blog",
+            ".bloomberg",
+            ".blue",
+            ".bms",
+            ".bmw",
+            ".bnpparibas",
+            ".boats",
+            ".boehringer",
+            ".bofa",
+            ".bom",
+            ".bond",
+            ".boo",
+            ".book",
+            ".booking",
+            ".bosch",
+            ".bostik",
+            ".boston",
+            ".bot",
+            ".boutique",
+            ".box",
+            ".bradesco",
+            ".bridgestone",
+            ".broadway",
+            ".broker",
+            ".brother",
+            ".brussels",
+            ".build",
+            ".builders",
+            ".business",
+            ".buy",
+            ".buzz",
+            ".bzh",
+            ".cab",
+            ".cafe",
+            ".cal",
+            ".call",
+            ".calvinklein",
+            ".cam",
+            ".camera",
+            ".camp",
+            ".canon",
+            ".capetown",
+            ".capital",
+            ".capitalone",
+            ".car",
+            ".caravan",
+            ".cards",
+            ".care",
+            ".career",
+            ".careers",
+            ".cars",
+            ".casa",
+            ".case",
+            ".cash",
+            ".casino",
+            ".cat",
+            ".catering",
+            ".catholic",
+            ".cba",
+            ".cbn",
+            ".cbre",
+            ".center",
+            ".ceo",
+            ".cern",
+            ".cfa",
+            ".cfd",
+            ".chanel",
+            ".channel",
+            ".charity",
+            ".chase",
+            ".chat",
+            ".cheap",
+            ".chintai",
+            ".christmas",
+            ".chrome",
+            ".church",
+            ".cipriani",
+            ".circle",
+            ".cisco",
+            ".citadel",
+            ".citi",
+            ".citic",
+            ".city",
+            ".claims",
+            ".cleaning",
+            ".click",
+            ".clinic",
+            ".clinique",
+            ".clothing",
+            ".cloud",
+            ".club",
+            ".clubmed",
+            ".coach",
+            ".codes",
+            ".coffee",
+            ".college",
+            ".cologne",
+            ".com",
+            ".commbank",
+            ".community",
+            ".company",
+            ".compare",
+            ".computer",
+            ".comsec",
+            ".condos",
+            ".construction",
+            ".consulting",
+            ".contact",
+            ".contractors",
+            ".cooking",
+            ".cool",
+            ".coop",
+            ".corsica",
+            ".country",
+            ".coupon",
+            ".coupons",
+            ".courses",
+            ".cpa",
+            ".credit",
+            ".creditcard",
+            ".creditunion",
+            ".cricket",
+            ".crown",
+            ".crs",
+            ".cruise",
+            ".cruises",
+            ".cuisinella",
+            ".cymru",
+            ".cyou",
+            ".dad",
+            ".dance",
+            ".data",
+            ".date",
+            ".dating",
+            ".datsun",
+            ".day",
+            ".dclk",
+            ".dds",
+            ".deal",
+            ".dealer",
+            ".deals",
+            ".degree",
+            ".delivery",
+            ".dell",
+            ".deloitte",
+            ".delta",
+            ".democrat",
+            ".dental",
+            ".dentist",
+            ".desi",
+            ".design",
+            ".dev",
+            ".dhl",
+            ".diamonds",
+            ".diet",
+            ".digital",
+            ".direct",
+            ".directory",
+            ".discount",
+            ".discover",
+            ".dish",
+            ".diy",
+            ".dnp",
+            ".docs",
+            ".doctor",
+            ".dog",
+            ".domains",
+            ".dot",
+            ".download",
+            ".drive",
+            ".dtv",
+            ".dubai",
+            ".dupont",
+            ".durban",
+            ".dvag",
+            ".dvr",
+            ".earth",
+            ".eat",
+            ".eco",
+            ".edeka",
+            ".edu",
+            ".education",
+            ".email",
+            ".emerck",
+            ".energy",
+            ".engineer",
+            ".engineering",
+            ".enterprises",
+            ".epson",
+            ".equipment",
+            ".ericsson",
+            ".erni",
+            ".esq",
+            ".estate",
+            ".eu",
+            ".eurovision",
+            ".eus",
+            ".events",
+            ".exchange",
+            ".expert",
+            ".exposed",
+            ".express",
+            ".extraspace",
+            ".fage",
+            ".fail",
+            ".fairwinds",
+            ".faith",
+            ".family",
+            ".fan",
+            ".fans",
+            ".farm",
+            ".farmers",
+            ".fashion",
+            ".fast",
+            ".fedex",
+            ".feedback",
+            ".ferrari",
+            ".ferrero",
+            ".fidelity",
+            ".fido",
+            ".film",
+            ".final",
+            ".finance",
+            ".financial",
+            ".fire",
+            ".firestone",
+            ".firmdale",
+            ".fish",
+            ".fishing",
+            ".fit",
+            ".fitness",
+            ".flickr",
+            ".flights",
+            ".flir",
+            ".florist",
+            ".flowers",
+            ".fly",
+            ".foo",
+            ".food",
+            ".football",
+            ".ford",
+            ".forex",
+            ".forsale",
+            ".forum",
+            ".foundation",
+            ".fox",
+            ".free",
+            ".fresenius",
+            ".frl",
+            ".frogans",
+            ".frontier",
+            ".ftr",
+            ".fujitsu",
+            ".fun",
+            ".fund",
+            ".furniture",
+            ".futbol",
+            ".fyi",
+            ".gal",
+            ".gallery",
+            ".gallo",
+            ".gallup",
+            ".game",
+            ".games",
+            ".gap",
+            ".garden",
+            ".gay",
+            ".gbiz",
+            ".gdn",
+            ".gea",
+            ".gent",
+            ".genting",
+            ".george",
+            ".ggee",
+            ".gift",
+            ".gifts",
+            ".gives",
+            ".giving",
+            ".glass",
+            ".gle",
+            ".global",
+            ".globo",
+            ".gmail",
+            ".gmbh",
+            ".gmo",
+            ".gmx",
+            ".godaddy",
+            ".gold",
+            ".goldpoint",
+            ".golf",
+            ".goodyear",
+            ".goog",
+            ".google",
+            ".gop",
+            ".got",
+            ".gov",
+            ".grainger",
+            ".graphics",
+            ".gratis",
+            ".green",
+            ".gripe",
+            ".grocery",
+            ".group",
+            ".gucci",
+            ".guge",
+            ".guide",
+            ".guitars",
+            ".guru",
+            ".hair",
+            ".hamburg",
+            ".hangout",
+            ".haus",
+            ".hbo",
+            ".hdfc",
+            ".hdfcbank",
+            ".health",
+            ".healthcare",
+            ".help",
+            ".here",
+            ".hermes",
+            ".hiphop",
+            ".hisamitsu",
+            ".hitachi",
+            ".hiv",
+            ".hkt",
+            ".hockey",
+            ".holdings",
+            ".holiday",
+            ".homedepot",
+            ".homegoods",
+            ".homes",
+            ".homesense",
+            ".honda",
+            ".horse",
+            ".hospital",
+            ".host",
+            ".hosting",
+            ".hot",
+            ".hotels",
+            ".hotmail",
+            ".house",
+            ".how",
+            ".hsbc",
+            ".hughes",
+            ".hyatt",
+            ".hyundai",
+            ".ibm",
+            ".icbc",
+            ".ice",
+            ".icu",
+            ".ieee",
+            ".ifm",
+            ".ikano",
+            ".imamat",
+            ".imdb",
+            ".immo",
+            ".immobilien",
+            ".inc",
+            ".industries",
+            ".infiniti",
+            ".info",
+            ".ing",
+            ".ink",
+            ".institute",
+            ".insurance",
+            ".insure",
+            ".int",
+            ".international",
+            ".intuit",
+            ".investments",
+            ".ipiranga",
+            ".irish",
+            ".ismaili",
+            ".ist",
+            ".istanbul",
+            ".itau",
+            ".itv",
+            ".jaguar",
+            ".java",
+            ".jcb",
+            ".jeep",
+            ".jetzt",
+            ".jewelry",
+            ".jio",
+            ".jll",
+            ".jmp",
+            ".jnj",
+            ".jobs",
+            ".joburg",
+            ".jot",
+            ".joy",
+            ".jpmorgan",
+            ".jprs",
+            ".juegos",
+            ".kaufen",
+            ".kddi",
+            ".kerryhotels",
+            ".kerryproperties",
+            ".kfh",
+            ".kia",
+            ".kids",
+            ".kim",
+            ".kindle",
+            ".kitchen",
+            ".kiwi",
+            ".koeln",
+            ".komatsu",
+            ".kosher",
+            ".kpmg",
+            ".kpn",
+            ".krd",
+            ".kred",
+            ".kuokgroup",
+            ".kyoto",
+            ".lacaixa",
+            ".lamborghini",
+            ".lamer",
+            ".land",
+            ".landrover",
+            ".lanxess",
+            ".lasalle",
+            ".lat",
+            ".latino",
+            ".latrobe",
+            ".law",
+            ".lawyer",
+            ".lds",
+            ".lease",
+            ".leclerc",
+            ".lefrak",
+            ".legal",
+            ".lego",
+            ".lexus",
+            ".lgbt",
+            ".lidl",
+            ".life",
+            ".lifeinsurance",
+            ".lifestyle",
+            ".lighting",
+            ".like",
+            ".lilly",
+            ".limited",
+            ".limo",
+            ".lincoln",
+            ".link",
+            ".live",
+            ".living",
+            ".llc",
+            ".llp",
+            ".loan",
+            ".loans",
+            ".locker",
+            ".locus",
+            ".lol",
+            ".london",
+            ".lotte",
+            ".lotto",
+            ".love",
+            ".lpl",
+            ".lplfinancial",
+            ".ltd",
+            ".ltda",
+            ".lundbeck",
+            ".luxe",
+            ".luxury",
+            ".madrid",
+            ".maif",
+            ".maison",
+            ".makeup",
+            ".man",
+            ".management",
+            ".mango",
+            ".map",
+            ".market",
+            ".marketing",
+            ".markets",
+            ".marriott",
+            ".marshalls",
+            ".mattel",
+            ".mba",
+            ".mckinsey",
+            ".med",
+            ".media",
+            ".meet",
+            ".melbourne",
+            ".meme",
+            ".memorial",
+            ".men",
+            ".menu",
+            ".merck",
+            ".merckmsd",
+            ".miami",
+            ".microsoft",
+            ".mil",
+            ".mini",
+            ".mint",
+            ".mit",
+            ".mitsubishi",
+            ".mlb",
+            ".mls",
+            ".mma",
+            ".mobi",
+            ".mobile",
+            ".moda",
+            ".moe",
+            ".moi",
+            ".mom",
+            ".monash",
+            ".money",
+            ".monster",
+            ".mormon",
+            ".mortgage",
+            ".moscow",
+            ".moto",
+            ".motorcycles",
+            ".mov",
+            ".movie",
+            ".msd",
+            ".mtn",
+            ".mtr",
+            ".museum",
+            ".music",
+            ".nab",
+            ".nagoya",
+            ".name",
+            ".navy",
+            ".nba",
+            ".nec",
+            ".net",
+            ".netbank",
+            ".netflix",
+            ".network",
+            ".neustar",
+            ".new",
+            ".news",
+            ".next",
+            ".nextdirect",
+            ".nexus",
+            ".nfl",
+            ".ngo",
+            ".nhk",
+            ".nico",
+            ".nike",
+            ".nikon",
+            ".ninja",
+            ".nissan",
+            ".nissay",
+            ".nokia",
+            ".norton",
+            ".now",
+            ".nowruz",
+            ".nowtv",
+            ".nra",
+            ".nrw",
+            ".ntt",
+            ".nyc",
+            ".obi",
+            ".observer",
+            ".office",
+            ".okinawa",
+            ".olayan",
+            ".olayangroup",
+            ".ollo",
+            ".omega",
+            ".one",
+            ".ong",
+            ".onl",
+            ".online",
+            ".ooo",
+            ".open",
+            ".oracle",
+            ".orange",
+            ".org",
+            ".organic",
+            ".origins",
+            ".osaka",
+            ".otsuka",
+            ".ott",
+            ".ovh",
+            ".page",
+            ".panasonic",
+            ".paris",
+            ".pars",
+            ".partners",
+            ".parts",
+            ".party",
+            ".pay",
+            ".pccw",
+            ".pet",
+            ".pfizer",
+            ".pharmacy",
+            ".phd",
+            ".philips",
+            ".phone",
+            ".photo",
+            ".photography",
+            ".photos",
+            ".physio",
+            ".pics",
+            ".pictet",
+            ".pictures",
+            ".pid",
+            ".pin",
+            ".ping",
+            ".pink",
+            ".pioneer",
+            ".pizza",
+            ".place",
+            ".play",
+            ".playstation",
+            ".plumbing",
+            ".plus",
+            ".pnc",
+            ".pohl",
+            ".poker",
+            ".politie",
+            ".porn",
+            ".post",
+            ".praxi",
+            ".press",
+            ".prime",
+            ".pro",
+            ".prod",
+            ".productions",
+            ".prof",
+            ".progressive",
+            ".promo",
+            ".properties",
+            ".property",
+            ".protection",
+            ".pru",
+            ".prudential",
+            ".pub",
+            ".pwc",
+            ".qpon",
+            ".quebec",
+            ".quest",
+            ".racing",
+            ".radio",
+            ".read",
+            ".realestate",
+            ".realtor",
+            ".realty",
+            ".recipes",
+            ".red",
+            ".redumbrella",
+            ".rehab",
+            ".reise",
+            ".reisen",
+            ".reit",
+            ".reliance",
+            ".ren",
+            ".rent",
+            ".rentals",
+            ".repair",
+            ".report",
+            ".republican",
+            ".rest",
+            ".restaurant",
+            ".review",
+            ".reviews",
+            ".rexroth",
+            ".rich",
+            ".richardli",
+            ".ricoh",
+            ".ril",
+            ".rio",
+            ".rip",
+            ".rocks",
+            ".rodeo",
+            ".rogers",
+            ".room",
+            ".rsvp",
+            ".rugby",
+            ".ruhr",
+            ".run",
+            ".rwe",
+            ".ryukyu",
+            ".saarland",
+            ".safe",
+            ".safety",
+            ".sakura",
+            ".sale",
+            ".salon",
+            ".samsclub",
+            ".samsung",
+            ".sandvik",
+            ".sandvikcoromant",
+            ".sanofi",
+            ".sap",
+            ".sarl",
+            ".sas",
+            ".save",
+            ".saxo",
+            ".sbi",
+            ".sbs",
+            ".scb",
+            ".schaeffler",
+            ".schmidt",
+            ".scholarships",
+            ".school",
+            ".schule",
+            ".schwarz",
+            ".science",
+            ".scot",
+            ".search",
+            ".seat",
+            ".secure",
+            ".security",
+            ".seek",
+            ".select",
+            ".sener",
+            ".services",
+            ".seven",
+            ".sew",
+            ".sex",
+            ".sexy",
+            ".sfr",
+            ".shangrila",
+            ".sharp",
+            ".shell",
+            ".shia",
+            ".shiksha",
+            ".shoes",
+            ".shop",
+            ".shopping",
+            ".shouji",
+            ".show",
+            ".silk",
+            ".sina",
+            ".singles",
+            ".site",
+            ".ski",
+            ".skin",
+            ".sky",
+            ".skype",
+            ".sling",
+            ".smart",
+            ".smile",
+            ".sncf",
+            ".soccer",
+            ".social",
+            ".softbank",
+            ".software",
+            ".sohu",
+            ".solar",
+            ".solutions",
+            ".song",
+            ".sony",
+            ".soy",
+            ".spa",
+            ".space",
+            ".sport",
+            ".spot",
+            ".srl",
+            ".stada",
+            ".staples",
+            ".star",
+            ".statebank",
+            ".statefarm",
+            ".stc",
+            ".stcgroup",
+            ".stockholm",
+            ".storage",
+            ".store",
+            ".stream",
+            ".studio",
+            ".study",
+            ".style",
+            ".su",
+            ".sucks",
+            ".supplies",
+            ".supply",
+            ".support",
+            ".surf",
+            ".surgery",
+            ".suzuki",
+            ".swatch",
+            ".swiss",
+            ".sydney",
+            ".systems",
+            ".tab",
+            ".taipei",
+            ".talk",
+            ".taobao",
+            ".target",
+            ".tatamotors",
+            ".tatar",
+            ".tattoo",
+            ".tax",
+            ".taxi",
+            ".tci",
+            ".tdk",
+            ".team",
+            ".tech",
+            ".technology",
+            ".tel",
+            ".temasek",
+            ".tennis",
+            ".teva",
+            ".thd",
+            ".theater",
+            ".theatre",
+            ".tiaa",
+            ".tickets",
+            ".tienda",
+            ".tips",
+            ".tires",
+            ".tirol",
+            ".tjmaxx",
+            ".tjx",
+            ".tkmaxx",
+            ".tmall",
+            ".today",
+            ".tokyo",
+            ".tools",
+            ".top",
+            ".toray",
+            ".toshiba",
+            ".total",
+            ".tours",
+            ".town",
+            ".toyota",
+            ".toys",
+            ".trade",
+            ".trading",
+            ".training",
+            ".travel",
+            ".travelers",
+            ".travelersinsurance",
+            ".trust",
+            ".trv",
+            ".tube",
+            ".tui",
+            ".tunes",
+            ".tushu",
+            ".tvs",
+            ".ubank",
+            ".ubs",
+            ".unicom",
+            ".university",
+            ".uno",
+            ".uol",
+            ".ups",
+            ".vacations",
+            ".vana",
+            ".vanguard",
+            ".vegas",
+            ".ventures",
+            ".verisign",
+            ".vermögensberater",
+            ".vermögensberatung",
+            ".versicherung",
+            ".vet",
+            ".viajes",
+            ".video",
+            ".vig",
+            ".viking",
+            ".villas",
+            ".vin",
+            ".vip",
+            ".virgin",
+            ".visa",
+            ".vision",
+            ".viva",
+            ".vivo",
+            ".vlaanderen",
+            ".vodka",
+            ".volvo",
+            ".vote",
+            ".voting",
+            ".voto",
+            ".voyage",
+            ".wales",
+            ".walmart",
+            ".walter",
+            ".wang",
+            ".wanggou",
+            ".watch",
+            ".watches",
+            ".weather",
+            ".weatherchannel",
+            ".web",
+            ".webcam",
+            ".weber",
+            ".website",
+            ".wed",
+            ".wedding",
+            ".weibo",
+            ".weir",
+            ".whoswho",
+            ".wien",
+            ".wiki",
+            ".williamhill",
+            ".win",
+            ".windows",
+            ".wine",
+            ".winners",
+            ".wme",
+            ".woodside",
+            ".work",
+            ".works",
+            ".world",
+            ".wow",
+            ".wtc",
+            ".wtf",
+            ".xbox",
+            ".xerox",
+            ".xin",
+            ".xxx",
+            ".xyz",
+            ".yachts",
+            ".yahoo",
+            ".yamaxun",
+            ".yandex",
+            ".yodobashi",
+            ".yoga",
+            ".yokohama",
+            ".you",
+            ".youtube",
+            ".yun",
+            ".zappos",
+            ".zara",
+            ".zero",
+            ".zip",
+            ".zone",
+            ".zuerich",
+            ".ελ",
+            ".ευ",
+            ".бг",
+            ".бел",
+            ".дети",
+            ".ею",
+            ".католик",
+            ".ком",
+            ".мкд",
+            ".мон",
+            ".москва",
+            ".онлайн",
+            ".орг",
+            ".рус",
+            ".рф",
+            ".сайт",
+            ".срб",
+            ".укр",
+            ".қаз",
+            ".հայ",
+            ".ישראל",
+            ".קום",
+            ".ابوظبي",
+            ".ارامكو",
+            ".الاردن",
+            ".البحرين",
+            ".الجزائر",
+            ".السعودية",
+            ".العليان",
+            ".المغرب",
+            ".امارات",
+            ".ایران",
+            ".بارت",
+            ".بازار",
+            ".بيتك",
+            ".بھارت",
+            ".تونس",
+            ".سودان",
+            ".سورية",
+            ".شبكة",
+            ".عراق",
+            ".عرب",
+            ".عمان",
+            ".فلسطين",
+            ".قطر",
+            ".كاثوليك",
+            ".كوم",
+            ".مصر",
+            ".مليسيا",
+            ".موريتانيا",
+            ".موقع",
+            ".همراه",
+            ".پاکستان",
+            ".ڀارت",
+            ".कॉम",
+            ".नेट",
+            ".भारत",
+            ".भारतम्",
+            ".भारोत",
+            ".संगठन",
+            ".বাংলা",
+            ".ভারত",
+            ".ভাৰত",
+            ".ਭਾਰਤ",
+            ".ભારત",
+            ".ଭାରତ",
+            ".இந்தியா",
+            ".இலங்கை",
+            ".சிங்கப்பூர்",
+            ".భారత్",
+            ".ಭಾರತ",
+            ".ഭാരതം",
+            ".ලංකා",
+            ".คอม",
+            ".ไทย",
+            ".ລາວ",
+            ".გე",
+            ".みんな",
+            ".アマゾン",
+            ".クラウド",
+            ".グーグル",
+            ".コム",
+            ".ストア",
+            ".セール",
+            ".ファッション",
+            ".ポイント",
+            ".世界",
+            ".中信",
+            ".中国",
+            ".中國",
+            ".中文网",
+            ".亚马逊",
+            ".企业",
+            ".佛山",
+            ".信息",
+            ".健康",
+            ".八卦",
+            ".公司",
+            ".公益",
+            ".台湾",
+            ".台灣",
+            ".商城",
+            ".商店",
+            ".商标",
+            ".嘉里",
+            ".嘉里大酒店",
+            ".在线",
+            ".大拿",
+            ".天主教",
+            ".娱乐",
+            ".家電",
+            ".广东",
+            ".微博",
+            ".慈善",
+            ".我爱你",
+            ".手机",
+            ".招聘",
+            ".政务",
+            ".政府",
+            ".新加坡",
+            ".新闻",
+            ".时尚",
+            ".書籍",
+            ".机构",
+            ".淡马锡",
+            ".游戏",
+            ".澳門",
+            ".点看",
+            ".移动",
+            ".组织机构",
+            ".网址",
+            ".网店",
+            ".网站",
+            ".网络",
+            ".联通",
+            ".谷歌",
+            ".购物",
+            ".通販",
+            ".集团",
+            ".電訊盈科",
+            ".飞利浦",
+            ".食品",
+            ".餐厅",
+            ".香格里拉",
+            ".香港",
+            ".닷넷",
+            ".닷컴",
+            ".삼성",
+            ".한국"
+        ]
+    },
+    {
+        "country": "Iran, Islamic Republic of",
+        "tlds": [
+            ".ir"
+        ]
+    },
+    {
+        "country": "Iraq",
+        "tlds": [
+            ".iq"
+        ]
+    },
+    {
+        "country": "Ireland",
+        "tlds": [
+            ".ie"
+        ]
+    },
+    {
+        "country": "Isle of Man",
+        "tlds": [
+            ".im"
+        ]
+    },
+    {
+        "country": "Israel",
+        "tlds": [
+            ".il"
+        ]
+    },
+    {
+        "country": "Italy",
+        "tlds": [
+            ".it"
+        ]
+    },
+    {
+        "country": "Jamaica",
+        "tlds": [
+            ".jm"
+        ]
+    },
+    {
+        "country": "Japan",
+        "tlds": [
+            ".jp"
+        ]
+    },
+    {
+        "country": "Jersey",
+        "tlds": [
+            ".je"
+        ]
+    },
+    {
+        "country": "Jordan",
+        "tlds": [
+            ".jo"
+        ]
+    },
+    {
+        "country": "Kazakhstan",
+        "tlds": [
+            ".kz"
+        ]
+    },
+    {
+        "country": "Kenya",
+        "tlds": [
+            ".ke"
+        ]
+    },
+    {
+        "country": "Kiribati",
+        "tlds": [
+            ".ki"
+        ]
+    },
+    {
+        "country": "Korea, Democratic People's Republic of",
+        "tlds": [
+            ".kp"
+        ]
+    },
+    {
+        "country": "Korea, Republic of",
+        "tlds": [
+            ".kr"
+        ]
+    },
+    {
+        "country": "Kuwait",
+        "tlds": [
+            ".kw"
+        ]
+    },
+    {
+        "country": "Kyrgyzstan",
+        "tlds": [
+            ".kg"
+        ]
+    },
+    {
+        "country": "Lao People's Democratic Republic",
+        "tlds": [
+            ".la"
+        ]
+    },
+    {
+        "country": "Latvia",
+        "tlds": [
+            ".lv"
+        ]
+    },
+    {
+        "country": "Lebanon",
+        "tlds": [
+            ".lb"
+        ]
+    },
+    {
+        "country": "Lesotho",
+        "tlds": [
+            ".ls"
+        ]
+    },
+    {
+        "country": "Liberia",
+        "tlds": [
+            ".lr"
+        ]
+    },
+    {
+        "country": "Libya",
+        "tlds": [
+            ".ly"
+        ]
+    },
+    {
+        "country": "Liechtenstein",
+        "tlds": [
+            ".li"
+        ]
+    },
+    {
+        "country": "Lithuania",
+        "tlds": [
+            ".lt"
+        ]
+    },
+    {
+        "country": "Luxembourg",
+        "tlds": [
+            ".lu"
+        ]
+    },
+    {
+        "country": "Macao",
+        "tlds": [
+            ".mo"
+        ]
+    },
+    {
+        "country": "Madagascar",
+        "tlds": [
+            ".mg"
+        ]
+    },
+    {
+        "country": "Malawi",
+        "tlds": [
+            ".mw"
+        ]
+    },
+    {
+        "country": "Malaysia",
+        "tlds": [
+            ".my"
+        ]
+    },
+    {
+        "country": "Maldives",
+        "tlds": [
+            ".mv"
+        ]
+    },
+    {
+        "country": "Mali",
+        "tlds": [
+            ".ml"
+        ]
+    },
+    {
+        "country": "Malta",
+        "tlds": [
+            ".mt"
+        ]
+    },
+    {
+        "country": "Marshall Islands",
+        "tlds": [
+            ".mh"
+        ]
+    },
+    {
+        "country": "Martinique",
+        "tlds": [
+            ".mq"
+        ]
+    },
+    {
+        "country": "Mauritania",
+        "tlds": [
+            ".mr"
+        ]
+    },
+    {
+        "country": "Mauritius",
+        "tlds": [
+            ".mu"
+        ]
+    },
+    {
+        "country": "Mayotte",
+        "tlds": [
+            ".yt"
+        ]
+    },
+    {
+        "country": "Mexico",
+        "tlds": [
+            ".mx"
+        ]
+    },
+    {
+        "country": "Micronesia, Federated States of",
+        "tlds": [
+            ".fm"
+        ]
+    },
+    {
+        "country": "Moldova, Republic of",
+        "tlds": [
+            ".md"
+        ]
+    },
+    {
+        "country": "Monaco",
+        "tlds": [
+            ".mc"
+        ]
+    },
+    {
+        "country": "Mongolia",
+        "tlds": [
+            ".mn"
+        ]
+    },
+    {
+        "country": "Montenegro",
+        "tlds": [
+            ".me"
+        ]
+    },
+    {
+        "country": "Montserrat",
+        "tlds": [
+            ".ms"
+        ]
+    },
+    {
+        "country": "Morocco",
+        "tlds": [
+            ".ma"
+        ]
+    },
+    {
+        "country": "Mozambique",
+        "tlds": [
+            ".mz"
+        ]
+    },
+    {
+        "country": "Myanmar",
+        "tlds": [
+            ".mm"
+        ]
+    },
+    {
+        "country": "Namibia",
+        "tlds": [
+            ".na"
+        ]
+    },
+    {
+        "country": "Nauru",
+        "tlds": [
+            ".nr"
+        ]
+    },
+    {
+        "country": "Nepal",
+        "tlds": [
+            ".np"
+        ]
+    },
+    {
+        "country": "Netherlands",
+        "tlds": [
+            ".nl"
+        ]
+    },
+    {
+        "country": "New Caledonia",
+        "tlds": [
+            ".nc"
+        ]
+    },
+    {
+        "country": "New Zealand",
+        "tlds": [
+            ".nz"
+        ]
+    },
+    {
+        "country": "Nicaragua",
+        "tlds": [
+            ".ni"
+        ]
+    },
+    {
+        "country": "Niger",
+        "tlds": [
+            ".ne"
+        ]
+    },
+    {
+        "country": "Nigeria",
+        "tlds": [
+            ".ng"
+        ]
+    },
+    {
+        "country": "Niue",
+        "tlds": [
+            ".nu"
+        ]
+    },
+    {
+        "country": "Norfolk Island",
+        "tlds": [
+            ".nf"
+        ]
+    },
+    {
+        "country": "North Macedonia",
+        "tlds": [
+            ".mk"
+        ]
+    },
+    {
+        "country": "Northern Mariana Islands",
+        "tlds": [
+            ".mp"
+        ]
+    },
+    {
+        "country": "Norway",
+        "tlds": [
+            ".no"
+        ]
+    },
+    {
+        "country": "Oman",
+        "tlds": [
+            ".om"
+        ]
+    },
+    {
+        "country": "Pakistan",
+        "tlds": [
+            ".pk"
+        ]
+    },
+    {
+        "country": "Palau",
+        "tlds": [
+            ".pw"
+        ]
+    },
+    {
+        "country": "Palestine, State of",
+        "tlds": [
+            ".ps"
+        ]
+    },
+    {
+        "country": "Panama",
+        "tlds": [
+            ".pa"
+        ]
+    },
+    {
+        "country": "Papua New Guinea",
+        "tlds": [
+            ".pg"
+        ]
+    },
+    {
+        "country": "Paraguay",
+        "tlds": [
+            ".py"
+        ]
+    },
+    {
+        "country": "Peru",
+        "tlds": [
+            ".pe"
+        ]
+    },
+    {
+        "country": "Philippines",
+        "tlds": [
+            ".ph"
+        ]
+    },
+    {
+        "country": "Pitcairn",
+        "tlds": [
+            ".pn"
+        ]
+    },
+    {
+        "country": "Poland",
+        "tlds": [
+            ".pl"
+        ]
+    },
+    {
+        "country": "Portugal",
+        "tlds": [
+            ".pt"
+        ]
+    },
+    {
+        "country": "Puerto Rico",
+        "tlds": [
+            ".pr"
+        ]
+    },
+    {
+        "country": "Qatar",
+        "tlds": [
+            ".qa"
+        ]
+    },
+    {
+        "country": "Romania",
+        "tlds": [
+            ".ro"
+        ]
+    },
+    {
+        "country": "Russian Federation",
+        "tlds": [
+            ".ru"
+        ]
+    },
+    {
+        "country": "Rwanda",
+        "tlds": [
+            ".rw"
+        ]
+    },
+    {
+        "country": "Réunion",
+        "tlds": [
+            ".re"
+        ]
+    },
+    {
+        "country": "Saint Helena, Ascension and Tristan da Cunha",
+        "tlds": [
+            ".sh"
+        ]
+    },
+    {
+        "country": "Saint Kitts and Nevis",
+        "tlds": [
+            ".kn"
+        ]
+    },
+    {
+        "country": "Saint Lucia",
+        "tlds": [
+            ".lc"
+        ]
+    },
+    {
+        "country": "Saint Pierre and Miquelon",
+        "tlds": [
+            ".pm"
+        ]
+    },
+    {
+        "country": "Saint Vincent and the Grenadines",
+        "tlds": [
+            ".vc"
+        ]
+    },
+    {
+        "country": "Samoa",
+        "tlds": [
+            ".ws"
+        ]
+    },
+    {
+        "country": "San Marino",
+        "tlds": [
+            ".sm"
+        ]
+    },
+    {
+        "country": "Sao Tome and Principe",
+        "tlds": [
+            ".st"
+        ]
+    },
+    {
+        "country": "Saudi Arabia",
+        "tlds": [
+            ".sa"
+        ]
+    },
+    {
+        "country": "Senegal",
+        "tlds": [
+            ".sn"
+        ]
+    },
+    {
+        "country": "Serbia",
+        "tlds": [
+            ".rs"
+        ]
+    },
+    {
+        "country": "Seychelles",
+        "tlds": [
+            ".sc"
+        ]
+    },
+    {
+        "country": "Sierra Leone",
+        "tlds": [
+            ".sl"
+        ]
+    },
+    {
+        "country": "Singapore",
+        "tlds": [
+            ".sg"
+        ]
+    },
+    {
+        "country": "Sint Maarten (Dutch part)",
+        "tlds": [
+            ".sx"
+        ]
+    },
+    {
+        "country": "Slovakia",
+        "tlds": [
+            ".sk"
+        ]
+    },
+    {
+        "country": "Slovenia",
+        "tlds": [
+            ".si"
+        ]
+    },
+    {
+        "country": "Solomon Islands",
+        "tlds": [
+            ".sb"
+        ]
+    },
+    {
+        "country": "Somalia",
+        "tlds": [
+            ".so"
+        ]
+    },
+    {
+        "country": "South Africa",
+        "tlds": [
+            ".za"
+        ]
+    },
+    {
+        "country": "South Georgia and the South Sandwich Islands",
+        "tlds": [
+            ".gs"
+        ]
+    },
+    {
+        "country": "South Sudan",
+        "tlds": [
+            ".ss"
+        ]
+    },
+    {
+        "country": "Spain",
+        "tlds": [
+            ".es"
+        ]
+    },
+    {
+        "country": "Sri Lanka",
+        "tlds": [
+            ".lk"
+        ]
+    },
+    {
+        "country": "Sudan",
+        "tlds": [
+            ".sd"
+        ]
+    },
+    {
+        "country": "Suriname",
+        "tlds": [
+            ".sr"
+        ]
+    },
+    {
+        "country": "Svalbard and Jan Mayen",
+        "tlds": [
+            ".sj"
+        ]
+    },
+    {
+        "country": "Sweden",
+        "tlds": [
+            ".se"
+        ]
+    },
+    {
+        "country": "Switzerland",
+        "tlds": [
+            ".ch"
+        ]
+    },
+    {
+        "country": "Syrian Arab Republic",
+        "tlds": [
+            ".sy"
+        ]
+    },
+    {
+        "country": "Taiwan, Province of China",
+        "tlds": [
+            ".tw"
+        ]
+    },
+    {
+        "country": "Tajikistan",
+        "tlds": [
+            ".tj"
+        ]
+    },
+    {
+        "country": "Tanzania, United Republic of",
+        "tlds": [
+            ".tz"
+        ]
+    },
+    {
+        "country": "Thailand",
+        "tlds": [
+            ".th"
+        ]
+    },
+    {
+        "country": "Timor-Leste",
+        "tlds": [
+            ".tl"
+        ]
+    },
+    {
+        "country": "Togo",
+        "tlds": [
+            ".tg"
+        ]
+    },
+    {
+        "country": "Tokelau",
+        "tlds": [
+            ".tk"
+        ]
+    },
+    {
+        "country": "Tonga",
+        "tlds": [
+            ".to"
+        ]
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "tlds": [
+            ".tt"
+        ]
+    },
+    {
+        "country": "Tunisia",
+        "tlds": [
+            ".tn"
+        ]
+    },
+    {
+        "country": "Turkmenistan",
+        "tlds": [
+            ".tm"
+        ]
+    },
+    {
+        "country": "Turks and Caicos Islands",
+        "tlds": [
+            ".tc"
+        ]
+    },
+    {
+        "country": "Tuvalu",
+        "tlds": [
+            ".tv"
+        ]
+    },
+    {
+        "country": "Türkiye",
+        "tlds": [
+            ".tr"
+        ]
+    },
+    {
+        "country": "Uganda",
+        "tlds": [
+            ".ug"
+        ]
+    },
+    {
+        "country": "Ukraine",
+        "tlds": [
+            ".ua"
+        ]
+    },
+    {
+        "country": "United Arab Emirates",
+        "tlds": [
+            ".ae"
+        ]
+    },
+    {
+        "country": "United Kingdom",
+        "tlds": [
+            ".gb",
+            ".uk"
+        ]
+    },
+    {
+        "country": "United States",
+        "tlds": [
+            ".us"
+        ]
+    },
+    {
+        "country": "Uruguay",
+        "tlds": [
+            ".uy"
+        ]
+    },
+    {
+        "country": "Uzbekistan",
+        "tlds": [
+            ".uz"
+        ]
+    },
+    {
+        "country": "Vanuatu",
+        "tlds": [
+            ".vu"
+        ]
+    },
+    {
+        "country": "Venezuela, Bolivarian Republic of",
+        "tlds": [
+            ".ve"
+        ]
+    },
+    {
+        "country": "Viet Nam",
+        "tlds": [
+            ".vn"
+        ]
+    },
+    {
+        "country": "Virgin Islands, British",
+        "tlds": [
+            ".vg"
+        ]
+    },
+    {
+        "country": "Virgin Islands, U.S.",
+        "tlds": [
+            ".vi"
+        ]
+    },
+    {
+        "country": "Wallis and Futuna",
+        "tlds": [
+            ".wf"
+        ]
+    },
+    {
+        "country": "Yemen",
+        "tlds": [
+            ".ye"
+        ]
+    },
+    {
+        "country": "Zambia",
+        "tlds": [
+            ".zm"
+        ]
+    },
+    {
+        "country": "Zimbabwe",
+        "tlds": [
+            ".zw"
+        ]
+    },
+    {
+        "country": "Åland Islands",
+        "tlds": [
+            ".ax"
+        ]
+    }
+]
