@@ -1,10 +1,25 @@
 #!/bin/bash
-python3 -m venv myenv
-source myenv/bin/activate
-pip3 install -r requirements.txt
+
+if [ ! -d "myvenv" ]; then
+    python3 -m venv myvenv
+else
+    echo "Virtual environment 'myvenv' already exists, skipping creation."
+fi
+
+source myvenv/bin/activate
+
+if [ -f "requirements.txt" ]; then
+    pip install -r requirements.txt
+fi
+
+
 sudo apt install bettercap -y
+
 chmod +x src/listenOnSomeOne.py
+
 rm -rf src/__pycache__
+
+
 PROCESSES=("bettercap" "ettercap" "wireshark" "etterfilter" "tshark")
 
 echo "[*] Checking and terminating sniffing tools if running..."
@@ -18,11 +33,44 @@ for PROC in "${PROCESSES[@]}"; do
     fi
 done
 
+x="$PWD"
+
+ALIAS_CMDS=(
+    "alias stealth-chopper='sudo $x/myvenv/bin/python $x/src/listenOnSomeOne.py'"
+    "alias stealth-chopper-pcap='$x/myvenv/bin/python $x/src/process_pcap.py'"
+    "alias stealth-chopper-webcap='streamlit run $x/src/pcap_web.py'"
+)
+
+if [[ "${SHELL:-}" == *"zsh"* ]]; then
+    RC_FILE="$HOME/.zshrc"
+else
+    RC_FILE="$HOME/.bashrc"
+fi
+
+touch "$RC_FILE"
+
+for ALIAS_CMD in "${ALIAS_CMDS[@]}"; do
+    if ! grep -qF "$ALIAS_CMD" "$RC_FILE" 2>/dev/null; then
+        printf '%s\n' "$ALIAS_CMD" >> "$RC_FILE"
+        echo "[+] Added: $ALIAS_CMD"
+    else
+        echo "[+] Already exists, skipping: $ALIAS_CMD"
+    fi
+
+    # Load alias immediately
+    if [[ -n "${ZSH_VERSION:-}" || -n "${BASH_VERSION:-}" ]]; then
+        eval "$ALIAS_CMD"
+    fi
+done
+
+echo "[+] All aliases are now available."
+
 clear
-sudo python3 src/listenOnSomeOne.py --interactive
+
+stealth-chopper --interactive
 
 echo "[*] Processing PCAP..."
-python3 src/process_pcap.py
+stealth-chopper-pcap
 
 echo "[*] Launching Streamlit dashboard..."
-streamlit run src/pcap_web.py
+stealth-chopper-web
