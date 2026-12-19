@@ -171,9 +171,9 @@ def parse_arguments():
 
 def print_usage():
     print(Fore.CYAN + "Usage:")
-    print(Fore.YELLOW + "\tpython3 src/process_pcap.py -f <pcap_file> -s [filter_url] -i [filter_ip] -c [filter_country] -t [time] -m [mac] -v [vendor] -H [hostname]\n")
+    print(Fore.YELLOW + "\tstealth-chopper-pcap -f <pcap_file> -s [filter_url] -i [filter_ip] -c [filter_country] -t [time] -m [mac] -v [vendor] -H [hostname]\n")
     print(Fore.CYAN + "Examples:")
-    print(Fore.YELLOW + "\tpython3 src/process_pcap.py -f *.pcap -s '.*linkedin.com' -i '192.168.1.121' -c 'US' -t '2025-12-07 13:20:30' -m 'xx:xx:xx:xx:xx:xx' -v 'mobile' -H 'router'")
+    print(Fore.YELLOW + "\tstealth-chopper-pcap -f *.pcap -s '.*linkedin.com' -i '192.168.1.121' -c 'US' -t '2025-12-07 13:20:30' -m 'xx:xx:xx:xx:xx:xx' -v 'mobile' -H 'router'")
 
 if __name__ == "__main__":
     if len(sys.argv) == 1:
