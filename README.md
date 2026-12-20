@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![Platform](https://img.shields.io/badge/Platform-Linux-green?logo=linux)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Version](https://img.shields.io/badge/Version-5.0.0-orange)
+![Version](https://img.shields.io/badge/Version-5.0.4-orange)
 ![API Keys](https://img.shields.io/badge/API%20Keys-Not%20Required-brightgreen)
 
 ---
@@ -21,7 +21,7 @@ The PCAP web interface has been updated with a redesigned **PCAP Intelligence Co
 ## Contents
 
 - [Features](#features)
-- [What's New in 5.0.0](#whats-new-in-500)
+- [What's New in 5.0.4](#whats-new-in-504)
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Main Tool Usage](#main-tool-usage)
@@ -53,7 +53,7 @@ The PCAP web interface has been updated with a redesigned **PCAP Intelligence Co
 9. **Geographic view** - Displays country-level DNS activity using a Folium map and public OpenStreetMap tiles. No map API key is required.
 10. **Charts and export** - Summarizes top queried domains, source-IP activity, and country distribution, and allows filtered records to be exported as CSV.
 
-## What's New in 5.0.0
+## What's New in 5.0.4
 
 This release updates the PCAP web interface and addresses issues reported during packet analysis.
 
