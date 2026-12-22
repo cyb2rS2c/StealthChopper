@@ -162,7 +162,7 @@ async def launch_wireshark(interface, target_ip, exclude_ips, url_file="assets/u
         "-w", output_file,
         "-Y", filter_str
     ])
-    subprocess.Popen(["wireshark", "-i", interface, "-k", "-Y", filter_str])
+    subprocess.Popen(["wireshark", "-i", interface, "-k", "-Y", filter_str, "-S", "-l"])
 
 
 def print_usage():
