@@ -73,4 +73,4 @@ echo "[*] Processing PCAP..."
 stealth-chopper-pcap
 
 echo "[*] Launching Streamlit dashboard..."
-stealth-chopper-web
+stealth-chopper-webcap
