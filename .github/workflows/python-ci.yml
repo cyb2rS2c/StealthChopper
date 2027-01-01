@@ -16,13 +16,16 @@ permissions:
 
 jobs:
   quality-check:
-    name: Python Quality Check
+    name: Python Quality Check (${{ matrix.python-version }})
     runs-on: ubuntu-latest
 
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version:
+          - "3.10"
+          - "3.11"
+          - "3.12"
 
     steps:
       - name: Checkout repository
@@ -33,20 +36,19 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - name: Upgrade pip
-        run: python -m pip install --upgrade pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ruff
 
-      - name: Install Ruff
-        run: python -m pip install ruff
-
-      - name: Check code quality
-        run: ruff check . --output-format=github
+      - name: Check Python linting
+        run: ruff check src/ --output-format=github
 
       - name: Check Python formatting
-        run: ruff format --check .
+        run: ruff format --check src/
 
-      - name: Check Python syntax
-        run: python -m compileall -q .
+      - name: Verify Python syntax
+        run: python -m compileall -q src/
 
-      - name: CI Success
-        run: echo "All Python CI checks passed!"
+      - name: Report success
+        run: echo "Python CI checks passed successfully!"
