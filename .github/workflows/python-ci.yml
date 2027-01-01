@@ -22,13 +22,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version:
-          - "3.10"
-          - "3.11"
-          - "3.12"
+        python-version: ["3.10", "3.11", "3.12"]
 
     steps:
-      - name: Clone repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -38,38 +35,48 @@ jobs:
 
       - name: Create virtual environment
         run: |
-          python -m venv myvenv
+          python3 -m venv myvenv
 
       - name: Upgrade pip
         run: |
           myvenv/bin/python -m pip install --upgrade pip
 
-      - name: Install project dependencies
+      - name: Install project requirements
         run: |
           if [ -f requirements.txt ]; then
             myvenv/bin/python -m pip install -r requirements.txt
           fi
 
-      - name: Install development tools
+      - name: Install development requirements
         run: |
-          myvenv/bin/python -m pip install ruff
+          if [ -f requirements-dev.txt ]; then
+            myvenv/bin/python -m pip install -r requirements-dev.txt
+          else
+            myvenv/bin/python -m pip install ruff
+          fi
 
-      - name: Check Python version
+      - name: Prepare executable scripts
+        run: |
+          chmod +x src/listenOnSomeOne.py
+          chmod +x src/process_pcap.py
+          rm -rf src/__pycache__
+
+      - name: Verify virtual environment
         run: |
           myvenv/bin/python --version
-
-      - name: Check Ruff lint
-        run: |
-          myvenv/bin/ruff check src/ --output-format=github
+          myvenv/bin/python -m pip list
 
       - name: Check Python formatting
         run: |
           myvenv/bin/ruff format --check src/
 
+      - name: Check Python lint
+        run: |
+          myvenv/bin/ruff check src/ --output-format=github
+
       - name: Check Python syntax
         run: |
           myvenv/bin/python -m compileall -q src/
 
-      - name: Success
-        run: |
-          echo "All Python quality checks passed!"
+      - name: CI success
+        run: echo "All Python checks passed!"
