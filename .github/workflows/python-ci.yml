@@ -2,12 +2,10 @@ name: Python CI
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
 
   pull_request:
-    branches:
-      - main
+    branches: [main]
 
   workflow_dispatch:
 
@@ -34,51 +32,36 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Create virtual environment
-        run: |
-          python -m venv myvenv
+        run: python -m venv myvenv
 
-      - name: Upgrade pip
+      - name: Install dependencies
         run: |
           myvenv/bin/python -m pip install --upgrade pip
 
-      - name: Install project requirements
-        run: |
           if [ -f requirements.txt ]; then
             myvenv/bin/python -m pip install -r requirements.txt
           fi
 
-      - name: Install development tools
-        run: |
-          myvenv/bin/python -m pip install ruff pytest
-
-      - name: Prepare scripts
-        run: |
-          chmod +x src/listenOnSomeOne.py
-          chmod +x src/process_pcap.py
-          rm -rf src/__pycache__
+          if [ -f requirements-dev.txt ]; then
+            myvenv/bin/python -m pip install -r requirements-dev.txt
+          else
+            myvenv/bin/python -m pip install ruff pytest
+          fi
 
       - name: Verify environment
         run: |
           myvenv/bin/python --version
-          myvenv/bin/ruff --version
+          myvenv/bin/python -m pip check
 
-      - name: Automatically fix safe lint issues
-        run: |
-          myvenv/bin/ruff check src/ --fix --output-format=github
-
-      - name: Format Python files
-        run: |
-          myvenv/bin/ruff format src/
-
-      - name: Verify Ruff lint
+      - name: Check Ruff lint
         run: |
           myvenv/bin/ruff check src/ --output-format=github
 
-      - name: Verify formatting
+      - name: Check formatting
         run: |
           myvenv/bin/ruff format --check src/
 
-      - name: Verify Python syntax
+      - name: Check Python syntax
         run: |
           myvenv/bin/python -m compileall -q src/
 
@@ -90,6 +73,5 @@ jobs:
             echo "No tests directory found. Skipping tests."
           fi
 
-      - name: Success
-        run: |
-          echo "All Python quality checks passed!"
+      - name: CI success
+        run: echo "All checks passed!"
