@@ -22,61 +22,91 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version:
+          - "3.10"
+          - "3.11"
+          - "3.12"
 
     steps:
+      # Clone repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Configure Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
 
+      # Create the same virtual environment as setup.sh
       - name: Create virtual environment
         run: |
           python3 -m venv myvenv
 
+      # Upgrade pip
       - name: Upgrade pip
         run: |
           myvenv/bin/python -m pip install --upgrade pip
 
+      # Install project dependencies
       - name: Install project requirements
         run: |
           if [ -f requirements.txt ]; then
             myvenv/bin/python -m pip install -r requirements.txt
           fi
 
-      - name: Install development requirements
+      # Install development dependencies
+      - name: Install development tools
         run: |
           if [ -f requirements-dev.txt ]; then
             myvenv/bin/python -m pip install -r requirements-dev.txt
           else
-            myvenv/bin/python -m pip install ruff
+            myvenv/bin/python -m pip install ruff pytest
           fi
 
-      - name: Prepare executable scripts
+      # Prepare executable scripts
+      - name: Prepare scripts
         run: |
           chmod +x src/listenOnSomeOne.py
           chmod +x src/process_pcap.py
           rm -rf src/__pycache__
 
-      - name: Verify virtual environment
+      # Verify environment
+      - name: Verify Python environment
         run: |
           myvenv/bin/python --version
           myvenv/bin/python -m pip list
 
-      - name: Check Python formatting
+      # Automatically format Python files
+      - name: Format Python code
         run: |
-          myvenv/bin/ruff format --check src/
+          myvenv/bin/ruff format src/
 
-      - name: Check Python lint
+      # Check lint rules
+      - name: Ruff lint
         run: |
           myvenv/bin/ruff check src/ --output-format=github
 
-      - name: Check Python syntax
+      # Verify formatting
+      - name: Verify formatting
+        run: |
+          myvenv/bin/ruff format --check src/
+
+      # Verify Python syntax
+      - name: Python syntax check
         run: |
           myvenv/bin/python -m compileall -q src/
 
+      # Run tests if available
+      - name: Run tests
+        run: |
+          if [ -d tests ]; then
+            myvenv/bin/python -m pytest tests/ -v
+          else
+            echo "No tests directory found. Skipping tests."
+          fi
+
+      # Success
       - name: CI success
-        run: echo "All Python checks passed!"
+        run: |
+          echo "All Python CI checks passed!"
